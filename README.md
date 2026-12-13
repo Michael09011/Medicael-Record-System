@@ -68,3 +68,6 @@ If you have any questions, feel free to reach out:
 <p align="left"> <a href="mailto:michaela00u@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge" /> </a> </p>
 Email: michaela00u@gmail.com
 
+## Local development configuration
+
+Copy `.env.example` to `.env` and set your own values. Never commit local database credentials, database dumps, or real patient data. Use synthetic demo data and a non-admin database account.
